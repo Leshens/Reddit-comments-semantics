@@ -63,4 +63,12 @@ Celem jest stworzenie aplikacji do analizy semantycznej wpisów na portalu społ
 |---------------|-----------|--------|----------|
 | ŚREQ-1        | Must  | Kompatybilność z powszechnymi przeglądarkami | Aplikacja działa bezproblemowo na najpopularniejszych przeglądarkach |
 
+## Narzędzia Deweloperskie
+|Technologia|	Opis|
+|---|---|
+|Python|	język programowania
+|RoBERTA|	model do analizy semantycznej
+|CoPilot| Asystent AI
+|GitHub|	serwis do kontroli versji
+|Visual Studio Code|	IDE
 
