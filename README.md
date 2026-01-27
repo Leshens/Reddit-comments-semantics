@@ -1,4 +1,53 @@
-# Reddit-comments-semantics
+## Uruchomienie
+
+Krótka instrukcja uruchomienia projektu lokalnie.
+
+- Utwórz środowisko wirtualne i je aktywuj:
+
+```powershell
+python -m venv venv
+# PowerShell
+.\venv\Scripts\Activate.ps1
+# (lub w CMD)
+.\venv\Scripts\activate
+```
+
+- Zainstaluj zależności:
+
+```powershell
+pip install -r requirements.txt
+```
+
+- Skonfiguruj dostęp do Reddit (PRAW):
+
+	- W pliku `praw.ini` (w katalogu projektu) uzupełnij dane:
+
+```
+[DEFAULT]
+client_id=YOUR_CLIENT_ID
+client_secret=YOUR_CLIENT_SECRET
+user_agent=your_app_name by /u/your_reddit_username
+```
+
+- Opcjonalnie ustaw parametry analizy edytując `analyze.py` (na początku pliku):
+
+	- `SUBREDDIT` — nazwa subreddita (np. "politics")
+	- `DATE` — data w formacie `YYYY-MM-DD` (np. `2024-07-13`)
+	- `TOP_POSTS`, `TOP_COMMENTS` — ile postów/komentarzy analizować
+
+- Uruchom skrypt:
+
+```powershell
+python analyze.py
+```
+
+- Wyniki i wygenerowane pliki znajdziesz w katalogu `docs/`:
+
+	- `docs/index.html` — strona z tabelą wyników
+	- `docs/emotions.png` — wykres rozkładu emocji (jeśli wygenerowano)
+
+Uwaga: model Hugging Face zostanie pobrany przy pierwszym uruchomieniu (wymagane połączenie internetowe). Skrypt korzysta z PRAW i wymaga poprawnie skonfigurowanego `praw.ini`.
+
 ## Cel:
 Celem jest stworzenie aplikacji do analizy semantycznej wpisów na portalu społecznościowym, Reddit. Ma to na celu pokazanie aktualnie panujących emocji na dany temat pośród internautów. 
 ## Udziałowcy
@@ -70,5 +119,5 @@ Celem jest stworzenie aplikacji do analizy semantycznej wpisów na portalu społ
 |RoBERTA|	model do analizy semantycznej
 |CoPilot| Asystent AI
 |GitHub|	serwis do kontroli versji
-|Visual Studio Code|	IDE
+|Visual Studio Code| 	IDE
 

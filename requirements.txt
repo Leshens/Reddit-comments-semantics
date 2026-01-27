@@ -1,0 +1,6 @@
+praw
+requests
+pandas
+transformers
+torch
+matplotlib
